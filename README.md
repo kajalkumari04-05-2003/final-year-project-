@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EduAI - AI-Powered Educational Platform
 
 A comprehensive, full-stack educational platform that leverages artificial intelligence to provide personalized learning experiences. Built with React.js, Python Flask, MongoDB, and open-source LLMs.
@@ -573,3 +574,7 @@ Built with ❤️ for educators and learners worldwide.
 **Version**: 1.0.0
 **Last Updated**: March 2026
 **Status**: Production Ready ✅
+=======
+# final-year-project-
+An intelligent student–teacher platform with authentication, AI chat, document processing, and assessment system.
+>>>>>>> 5dd40b2776a347faee24466f79aaaf4fc318a6db
